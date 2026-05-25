@@ -1,4 +1,5 @@
-import { motion } from "motion/react";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Sun, Moon, Globe, ChevronDown } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
@@ -13,6 +14,8 @@ export default function Navbar() {
   const [isDark, setIsDark] = useState(false);
   const location = useLocation();
   const langRef = useRef<HTMLDivElement>(null);
+  const mobileMenuRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -30,6 +33,15 @@ export default function Navbar() {
       window.removeEventListener("mousedown", handleClickOutside);
     };
   }, []);
+
+  useGSAP(() => {
+    if (isOpen) {
+      gsap.fromTo(mobileMenuRef.current, 
+        { y: -20, opacity: 0 }, 
+        { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }
+      );
+    }
+  }, { dependencies: [isOpen] });
 
   const toggleTheme = () => {
     const newTheme = !isDark;
@@ -50,6 +62,7 @@ export default function Navbar() {
 
   return (
     <nav
+      ref={containerRef}
       className={cn(
         "fixed top-0 w-full z-50 transition-all duration-300 border-b",
         scrolled
@@ -171,9 +184,8 @@ export default function Navbar() {
 
       {/* Mobile Nav */}
       {isOpen && (
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
+        <div
+          ref={mobileMenuRef}
           className="absolute top-full left-0 w-full bg-background border-b border-border p-6 md:hidden flex flex-col gap-4 shadow-xl"
         >
           {navLinks.map((link) => (
@@ -193,7 +205,7 @@ export default function Navbar() {
           >
             {t.nav.cta}
           </Link>
-        </motion.div>
+        </div>
       )}
     </nav>
   );

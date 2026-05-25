@@ -1,4 +1,5 @@
-import { motion } from "motion/react";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -6,7 +7,7 @@ import { Button } from "@/src/components/ui/button";
 import { Input } from "@/src/components/ui/input";
 import { Textarea } from "@/src/components/ui/textarea";
 import { Mail, MapPin, Send } from "lucide-react";
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { useLanguage } from "@/src/context/LanguageContext";
 
 const contactSchema = z.object({
@@ -21,6 +22,7 @@ type ContactFormValues = z.infer<typeof contactSchema>;
 export default function Contact() {
   const { t } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
+  const containerRef = useRef<HTMLDivElement>(null);
 
   const {
     register,
@@ -40,16 +42,30 @@ export default function Contact() {
     setTimeout(() => setSubmitted(false), 5000);
   };
 
+  useGSAP(() => {
+    const tl = gsap.timeline();
+    tl.from(".contact-info > *", {
+      opacity: 0,
+      x: -30,
+      duration: 1,
+      stagger: 0.2,
+      ease: "power3.out"
+    })
+    .from(".contact-form", {
+      opacity: 0,
+      y: 30,
+      duration: 1,
+      ease: "power3.out"
+    }, "-=0.6");
+  }, { scope: containerRef });
+
   return (
-    <div className="pt-32 pb-32 min-h-screen">
+    <div ref={containerRef} className="pt-32 pb-32 min-h-screen">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-          >
+          <div className="contact-info">
             <h1 className="text-6xl md:text-8xl font-bold tracking-tighter mb-8 italic">{t.contact.title}</h1>
-            <p className="text-xl text-muted-foreground mb-12 max-w-lg leading-relaxed">
+            <p className="text-xl text-muted-foreground mb-12 max-lg:max-w-lg leading-relaxed">
               {t.contact.subtitle}
             </p>
 
@@ -73,13 +89,9 @@ export default function Contact() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="bg-secondary/20 p-8 md:p-12 rounded-2xl border border-border"
-          >
+          <div className="contact-form bg-secondary/20 p-8 md:p-12 rounded-2xl border border-border">
             {submitted ? (
               <div className="h-full flex flex-col items-center justify-center text-center py-20">
                 <div className="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6">
@@ -158,7 +170,7 @@ export default function Contact() {
                 </p>
               </form>
             )}
-          </motion.div>
+          </div>
         </div>
       </div>
     </div>

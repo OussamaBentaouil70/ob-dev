@@ -1,14 +1,29 @@
 import { useParams, Link } from "react-router-dom";
-import { motion } from "motion/react";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
 import { ArrowLeft, Clock, Calendar, Share2, Tag } from "lucide-react";
 import { Badge } from "@/src/components/ui/badge";
 import { Button } from "@/src/components/ui/button";
+import { useRef } from "react";
 import { useLanguage } from "@/src/context/LanguageContext";
 
 export default function BlogDetail() {
   const { t } = useLanguage();
   const { id } = useParams();
   const post = t.blogs.find((b: any) => b.id === id);
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useGSAP(() => {
+    if (post) {
+      gsap.from(".blog-content > *", {
+        opacity: 0,
+        y: 20,
+        duration: 1,
+        stagger: 0.1,
+        ease: "power3.out"
+      });
+    }
+  }, { scope: containerRef });
 
   if (!post) {
     return (
@@ -22,12 +37,9 @@ export default function BlogDetail() {
   }
 
   return (
-    <div className="pt-32 pb-32 min-h-screen">
-      <div className="max-w-4xl mx-auto px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-        >
+    <div ref={containerRef} className="pt-32 pb-32 min-h-screen">
+      <div className="blog-content max-w-4xl mx-auto px-6">
+        <div>
           <Button variant="ghost" asChild className="mb-12 hover:gap-3 transition-all -ml-4 font-bold">
             <Link to="/blog">
               <ArrowLeft size={18} className="mr-2" /> {t.blog.back}
@@ -89,7 +101,7 @@ export default function BlogDetail() {
                <Button className="rounded-full px-8 font-black">{t.blog.subscribe}</Button>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </div>
   );
