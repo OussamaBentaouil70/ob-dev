@@ -4,6 +4,7 @@ import Navbar from "@/src/components/layout/Navbar";
 import Footer from "@/src/components/layout/Footer";
 import Home from "@/src/pages/Home";
 import Work from "@/src/pages/Work";
+import ProjectDetail from "@/src/pages/ProjectDetail";
 import Blog from "@/src/pages/Blog";
 import BlogDetail from "@/src/pages/BlogDetail";
 import Contact from "@/src/pages/Contact";
@@ -30,6 +31,7 @@ export default function App() {
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/work" element={<Work />} />
+<Route path="/work/:id" element={<ProjectDetail />} />
                 <Route path="/blog" element={<Blog />} />
                 <Route path="/blog/:id" element={<BlogDetail />} />
                 <Route path="/contact" element={<Contact />} />

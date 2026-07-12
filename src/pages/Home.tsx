@@ -191,7 +191,7 @@ export default function Home() {
                 key={item.id}
                 className="work-card group flex flex-col"
               >
-                <div className="relative aspect-[4/3] rounded-3xl overflow-hidden border border-border bg-secondary/10 shadow-lg group-hover:shadow-2xl transition-all duration-500">
+                <Link to={`/work/${item.id}`} className="relative aspect-[4/3] rounded-3xl overflow-hidden border border-border bg-secondary/10 shadow-lg group-hover:shadow-2xl transition-all duration-500 block">
                   <img
                     src={item.image}
                     alt={item.title}
@@ -203,9 +203,9 @@ export default function Home() {
                       {item.category}
                     </Badge>
                   </div>
-                </div>
+                </Link>
                 <div className="mt-8">
-                  <h3 className="text-2xl font-bold tracking-tighter mb-3 group-hover:text-primary transition-colors italic">{item.title}</h3>
+                  <Link to={`/work/${item.id}`} className="text-2xl font-bold tracking-tighter mb-3 group-hover:text-primary transition-colors italic block">{item.title}</Link>
                   <p className="text-muted-foreground line-clamp-2 text-sm leading-relaxed font-medium mb-6">
                     {item.description}
                   </p>

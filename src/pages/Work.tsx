@@ -5,6 +5,7 @@ import ScrollTrigger from "gsap/ScrollTrigger";
 import { Badge } from "@/src/components/ui/badge";
 import { Tabs, TabsList, TabsTrigger } from "@/src/components/ui/tabs";
 import { ExternalLink, Github } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useLanguage } from "@/src/context/LanguageContext";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -94,7 +95,7 @@ export default function Work() {
               key={project.id}
               className="work-grid-card group flex flex-col gap-6"
             >
-              <div className="relative aspect-[16/9] overflow-hidden rounded-xl border border-border bg-secondary/10">
+              <Link to={`/work/${project.id}`} className="relative aspect-[16/9] overflow-hidden rounded-xl border border-border bg-secondary/10 block">
                 <img
                   src={project.image}
                   alt={project.title}
@@ -106,12 +107,12 @@ export default function Work() {
                     {project.category}
                   </Badge>
                 </div>
-              </div>
+              </Link>
 
               <div>
                 <div className="flex justify-between items-start mb-4">
                   <div>
-                    <h3 className="text-3xl font-bold tracking-tight mb-2 italic group-hover:text-primary transition-colors">{project.title}</h3>
+                    <Link to={`/work/${project.id}`} className="text-3xl font-bold tracking-tight mb-2 italic group-hover:text-primary transition-colors block">{project.title}</Link>
                     <div className="flex flex-wrap gap-2">
                       {project.tech.map((tech: string) => (
                         <span key={tech} className="font-mono text-xs text-muted-foreground px-2 py-1 rounded bg-secondary/50 border border-border/50">
@@ -121,12 +122,18 @@ export default function Work() {
                     </div>
                   </div>
                   <div className="flex gap-4">
-                    <button className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition-all">
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition-all">
                       <Github size={20} />
-                    </button>
-                    <button className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition-all">
-                      <ExternalLink size={20} />
-                    </button>
+                    </a>
+                    {project.link ? (
+                      <a href={project.link} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition-all">
+                        <ExternalLink size={20} />
+                      </a>
+                    ) : (
+                      <button className="p-2 rounded-full border border-border opacity-30 cursor-not-allowed">
+                        <ExternalLink size={20} />
+                      </button>
+                    )}
                   </div>
                 </div>
                 <p className="text-muted-foreground leading-relaxed max-w-xl">

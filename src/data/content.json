@@ -58,27 +58,103 @@
     "portfolio": [
       {
         "id": 1,
-        "title": "FinTech Nexus",
+        "title": "RIAD",
         "category": "Web",
-        "tech": ["Next.js", "Laravel", "PostgreSQL"],
-        "description": "A comprehensive wealth management platform with real-time analytics.",
-        "image": "https://picsum.photos/seed/nexus/800/600"
+        "tech": ["TypeScript", "React"],
+        "description": "A modern web application built with TypeScript and React.",
+        "github": "https://github.com/OussamaBentaouil70/RIAD",
+        "link": "",
+        "image": "https://picsum.photos/seed/riad/800/600"
       },
       {
         "id": 2,
-        "title": "HealthSync Mobile",
-        "category": "Mobile",
-        "tech": ["React Native", "Firebase", "Node.js"],
-        "description": "Telemedicine application with encrypted video and patient management.",
-        "image": "https://picsum.photos/seed/health/800/600"
+        "title": "Sofia Clinic",
+        "category": "Web",
+        "tech": ["TypeScript", "React"],
+        "description": "A clinic management web application.",
+        "github": "https://github.com/OussamaBentaouil70/sofia-clinic",
+        "link": "https://dental.soufia-clinic.com/",
+        "image": "https://picsum.photos/seed/sofia/800/600"
       },
       {
         "id": 3,
-        "title": "LogiTrack Pro",
+        "title": "Marrakech Proposal",
+        "category": "Web",
+        "tech": ["TypeScript", "Next.js"],
+        "description": "A proposal platform built with TypeScript and Next.js.",
+        "github": "https://github.com/OussamaBentaouil70/marrakech-proposal",
+        "link": "",
+        "image": "https://picsum.photos/seed/marrakech/800/600"
+      },
+      {
+        "id": 4,
+        "title": "Brazil Immigration",
+        "category": "Web",
+        "tech": ["HTML", "CSS", "JavaScript"],
+        "description": "Brazil immigration information website.",
+        "github": "https://github.com/OussamaBentaouil70/brazil-immigration",
+        "link": "",
+        "image": "https://picsum.photos/seed/brazil/800/600"
+      },
+      {
+        "id": 5,
+        "title": "Image Prompt",
+        "category": "Web",
+        "tech": ["JavaScript", "HTML", "CSS"],
+        "description": "A website to create image prompts and text prompts.",
+        "github": "https://github.com/OussamaBentaouil70/image_prompt",
+        "link": "",
+        "image": "https://picsum.photos/seed/imageprompt/800/600"
+      },
+      {
+        "id": 6,
+        "title": "My Marrakech Trip",
+        "category": "Web",
+        "tech": ["TypeScript", "Next.js"],
+        "description": "A travel platform for exploring Marrakech.",
+        "github": "https://github.com/OussamaBentaouil70/uptomarrakech",
+        "link": "https://mymarrakechtrip.com/",
+        "image": "https://picsum.photos/seed/mymarrakech/800/600"
+      },
+      {
+        "id": 7,
+        "title": "CloudBankApp",
         "category": "Desktop",
-        "tech": ["Electron", "React", "Rust"],
-        "description": "Global logistics tracking dashboard for desktop terminals.",
-        "image": "https://picsum.photos/seed/logi/800/600"
+        "tech": ["Java", "Cloud"],
+        "description": "A cloud-based banking application.",
+        "github": "https://github.com/OussamaBentaouil70/CloudBankApp",
+        "link": "",
+        "image": "https://picsum.photos/seed/cloudbank/800/600"
+      },
+      {
+        "id": 8,
+        "title": "MERN Estate",
+        "category": "Web",
+        "tech": ["MongoDB", "Express", "React", "Node.js", "Tailwind"],
+        "description": "A real estate application built with the MERN stack.",
+        "github": "https://github.com/OussamaBentaouil70/mern-estate",
+        "link": "",
+        "image": "https://picsum.photos/seed/mern/800/600"
+      },
+      {
+        "id": 9,
+        "title": "Notes",
+        "category": "Desktop",
+        "tech": ["Python", "PyQt5", "SQLite"],
+        "description": "Desktop note-taking app with full CRUD, search, and export.",
+        "github": "https://github.com/OussamaBentaouil70/notes",
+        "link": "",
+        "image": "https://picsum.photos/seed/notes/800/600"
+      },
+      {
+        "id": 10,
+        "title": "Riad Landingpage",
+        "category": "Web",
+        "tech": ["HTML", "CSS"],
+        "description": "A landing page for a Moroccan riad guest house.",
+        "github": "https://github.com/OussamaBentaouil70/riad-landingpage",
+        "link": "",
+        "image": "https://picsum.photos/seed/riadlanding/800/600"
       }
     ],
     "testimonials": {
@@ -213,27 +289,103 @@
     "portfolio": [
       {
         "id": 1,
-        "title": "FinTech Nexus",
+        "title": "RIAD",
         "category": "Web",
-        "tech": ["Next.js", "Laravel", "PostgreSQL"],
-        "description": "Une plateforme complète de gestion de patrimoine avec analyses en temps réel.",
-        "image": "https://picsum.photos/seed/nexus/800/600"
+        "tech": ["TypeScript", "React"],
+        "description": "Une application web moderne construite avec TypeScript et React.",
+        "github": "https://github.com/OussamaBentaouil70/RIAD",
+        "link": "",
+        "image": "https://picsum.photos/seed/riad/800/600"
       },
       {
         "id": 2,
-        "title": "HealthSync Mobile",
-        "category": "Mobile",
-        "tech": ["React Native", "Firebase", "Node.js"],
-        "description": "Application de télémédecine avec vidéo cryptée et gestion des patients.",
-        "image": "https://picsum.photos/seed/health/800/600"
+        "title": "Sofia Clinic",
+        "category": "Web",
+        "tech": ["TypeScript", "React"],
+        "description": "Une application web de gestion de clinique médicale.",
+        "github": "https://github.com/OussamaBentaouil70/sofia-clinic",
+        "link": "https://dental.soufia-clinic.com/",
+        "image": "https://picsum.photos/seed/sofia/800/600"
       },
       {
         "id": 3,
-        "title": "LogiTrack Pro",
+        "title": "Marrakech Proposal",
+        "category": "Web",
+        "tech": ["TypeScript", "Next.js"],
+        "description": "Une plateforme de proposition construite avec TypeScript et Next.js.",
+        "github": "https://github.com/OussamaBentaouil70/marrakech-proposal",
+        "link": "",
+        "image": "https://picsum.photos/seed/marrakech/800/600"
+      },
+      {
+        "id": 4,
+        "title": "Brazil Immigration",
+        "category": "Web",
+        "tech": ["HTML", "CSS", "JavaScript"],
+        "description": "Site d'information sur l'immigration au Brésil.",
+        "github": "https://github.com/OussamaBentaouil70/brazil-immigration",
+        "link": "",
+        "image": "https://picsum.photos/seed/brazil/800/600"
+      },
+      {
+        "id": 5,
+        "title": "Image Prompt",
+        "category": "Web",
+        "tech": ["JavaScript", "HTML", "CSS"],
+        "description": "Un site web pour créer des prompts d'images et de texte.",
+        "github": "https://github.com/OussamaBentaouil70/image_prompt",
+        "link": "",
+        "image": "https://picsum.photos/seed/imageprompt/800/600"
+      },
+      {
+        "id": 6,
+        "title": "My Marrakech Trip",
+        "category": "Web",
+        "tech": ["TypeScript", "Next.js"],
+        "description": "Une plateforme de voyage pour découvrir Marrakech.",
+        "github": "https://github.com/OussamaBentaouil70/uptomarrakech",
+        "link": "https://mymarrakechtrip.com/",
+        "image": "https://picsum.photos/seed/mymarrakech/800/600"
+      },
+      {
+        "id": 7,
+        "title": "CloudBankApp",
         "category": "Bureau",
-        "tech": ["Electron", "React", "Rust"],
-        "description": "Tableau de bord de suivi logistique mondial pour terminaux de bureau.",
-        "image": "https://picsum.photos/seed/logi/800/600"
+        "tech": ["Java", "Cloud"],
+        "description": "Une application bancaire basée sur le cloud.",
+        "github": "https://github.com/OussamaBentaouil70/CloudBankApp",
+        "link": "",
+        "image": "https://picsum.photos/seed/cloudbank/800/600"
+      },
+      {
+        "id": 8,
+        "title": "MERN Estate",
+        "category": "Web",
+        "tech": ["MongoDB", "Express", "React", "Node.js", "Tailwind"],
+        "description": "Une application immobilière construite avec le stack MERN.",
+        "github": "https://github.com/OussamaBentaouil70/mern-estate",
+        "link": "",
+        "image": "https://picsum.photos/seed/mern/800/600"
+      },
+      {
+        "id": 9,
+        "title": "Notes",
+        "category": "Bureau",
+        "tech": ["Python", "PyQt5", "SQLite"],
+        "description": "Application de notes de bureau avec CRUD complet, recherche et export.",
+        "github": "https://github.com/OussamaBentaouil70/notes",
+        "link": "",
+        "image": "https://picsum.photos/seed/notes/800/600"
+      },
+      {
+        "id": 10,
+        "title": "Riad Landingpage",
+        "category": "Web",
+        "tech": ["HTML", "CSS"],
+        "description": "Une page d'accueil pour une maison d'hôtes marocaine.",
+        "github": "https://github.com/OussamaBentaouil70/riad-landingpage",
+        "link": "",
+        "image": "https://picsum.photos/seed/riadlanding/800/600"
       }
     ],
     "testimonials": {
