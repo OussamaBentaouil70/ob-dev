@@ -152,7 +152,7 @@ export default function Home() {
             <h2 className="text-4xl md:text-6xl font-bold font-heading tracking-tighter mb-4">{t.services.title}</h2>
             <p className="text-muted-foreground max-w-xl mx-auto uppercase font-mono tracking-widest text-xs">{t.services.tagline}</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-1 bg-border/20 border border-border">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-1 bg-border/20 border border-border">
             {t.services.items.map((service: any, idx: number) => {
               const Icon = iconMap[service.icon] || Globe;
               return (

@@ -8,7 +8,7 @@ import { useRef } from "react";
 import { useLanguage } from "@/src/context/LanguageContext";
 
 export default function BlogDetail() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const { id } = useParams();
   const post = t.blogs.find((b: any) => b.id === id);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -28,7 +28,7 @@ export default function BlogDetail() {
   if (!post) {
     return (
       <div className="pt-40 text-center min-h-screen font-heading">
-        <h1 className="text-4xl font-bold italic">{t.language === 'en' ? 'Post Not Found' : 'Article Non Trouvé'}</h1>
+        <h1 className="text-4xl font-bold italic">{language === 'en' ? 'Post Not Found' : 'Article Non Trouvé'}</h1>
         <Button asChild className="mt-8 rounded-full font-black">
           <Link to="/blog">{t.blog.back}</Link>
         </Button>
@@ -88,10 +88,10 @@ export default function BlogDetail() {
           <div className="mt-32 pt-16 border-t border-border flex flex-col md:flex-row justify-between items-center gap-8">
             <div>
               <h4 className="font-bold mb-2">
-                {t.language === 'en' ? 'Want more insights?' : 'Plus d\'expertise ?'}
+                {language === 'en' ? 'Want more insights?' : 'Plus d\'expertise ?'}
               </h4>
               <p className="text-muted-foreground">
-                {t.language === 'en' 
+                {language === 'en' 
                   ? 'Follow us on technical deep-dives and engineering breakthroughs.' 
                   : 'Suivez nos plongées techniques et avancées en ingénierie.'
                 }

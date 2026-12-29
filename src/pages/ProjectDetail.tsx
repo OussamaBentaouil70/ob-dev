@@ -8,7 +8,7 @@ import { useRef } from "react";
 import { useLanguage } from "@/src/context/LanguageContext";
 
 export default function ProjectDetail() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const { id } = useParams();
   const project = t.portfolio.find((p: any) => String(p.id) === id);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -28,9 +28,9 @@ export default function ProjectDetail() {
   if (!project) {
     return (
       <div className="pt-40 text-center min-h-screen font-heading">
-        <h1 className="text-4xl font-bold italic">{t.language === 'en' ? 'Project Not Found' : 'Projet Non Trouvé'}</h1>
+        <h1 className="text-4xl font-bold italic">{language === 'en' ? 'Project Not Found' : 'Projet Non Trouvé'}</h1>
         <Button asChild className="mt-8 rounded-full font-black">
-          <Link to="/work">{t.language === 'en' ? 'Back to Work' : 'Retour aux Projets'}</Link>
+          <Link to="/work">{language === 'en' ? 'Back to Work' : 'Retour aux Projets'}</Link>
         </Button>
       </div>
     );
@@ -41,7 +41,7 @@ export default function ProjectDetail() {
       <div className="project-content max-w-4xl mx-auto px-6">
         <Button variant="ghost" asChild className="mb-12 hover:gap-3 transition-all -ml-4 font-bold">
           <Link to="/work">
-            <ArrowLeft size={18} className="mr-2" /> {t.language === 'en' ? 'Back to Work' : 'Retour aux Projets'}
+            <ArrowLeft size={18} className="mr-2" /> {language === 'en' ? 'Back to Work' : 'Retour aux Projets'}
           </Link>
         </Button>
 
@@ -60,6 +60,8 @@ export default function ProjectDetail() {
           <img
             src={project.image}
             alt={project.title}
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
             referrerPolicy="no-referrer"
           />
@@ -69,14 +71,14 @@ export default function ProjectDetail() {
           {project.github && (
             <a href={project.github} target="_blank" rel="noopener noreferrer">
               <Button variant="outline" className="rounded-full font-bold gap-2">
-                <Github size={18} /> {t.language === 'en' ? 'View Source' : 'Voir le Code'}
+                <Github size={18} /> {language === 'en' ? 'View Source' : 'Voir le Code'}
               </Button>
             </a>
           )}
           {project.link && (
             <a href={project.link} target="_blank" rel="noopener noreferrer">
               <Button className="rounded-full font-bold gap-2">
-                <ExternalLink size={18} /> {t.language === 'en' ? 'Live Demo' : 'Démo en Direct'}
+                <ExternalLink size={18} /> {language === 'en' ? 'Live Demo' : 'Démo en Direct'}
               </Button>
             </a>
           )}
@@ -97,10 +99,10 @@ export default function ProjectDetail() {
         <div className="mt-32 pt-16 border-t border-border flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <h4 className="font-bold mb-2">
-              {t.language === 'en' ? 'Interested in this project?' : 'Intéressé par ce projet ?'}
+              {language === 'en' ? 'Interested in this project?' : 'Intéressé par ce projet ?'}
             </h4>
             <p className="text-muted-foreground">
-              {t.language === 'en'
+              {language === 'en'
                 ? 'Let\'s build something amazing together.'
                 : 'Construisons ensemble quelque chose d\'extraordinaire.'}
             </p>

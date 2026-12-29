@@ -11,19 +11,15 @@ import { useLanguage } from "@/src/context/LanguageContext";
 gsap.registerPlugin(ScrollTrigger);
 
 export default function Work() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [filter, setFilter] = useState("All");
   const containerRef = useRef<HTMLDivElement>(null);
   
-  const categories = ["All", "Web", "Mobile", "Desktop", "Bureau"];
+  const categories: string[] = ["All", ...Array.from(new Set<string>(t.portfolio.map((p: any) => p.category)))];
 
   const filteredProjects = filter === "All"
     ? t.portfolio
-    : t.portfolio.filter((p: any) => 
-        p.category === filter || 
-        (filter === "Desktop" && p.category === "Bureau") ||
-        (filter === "Bureau" && p.category === "Desktop")
-      );
+    : t.portfolio.filter((p: any) => p.category === filter);
 
   useGSAP(() => {
     // Header Animation
@@ -76,14 +72,14 @@ export default function Work() {
 
         <Tabs defaultValue="All" className="mb-12">
           <TabsList className="bg-secondary/50 border border-border p-1 bg-background">
-            {["All", "Web", "Mobile", t.language === 'en' ? "Desktop" : "Bureau"].map(c => (
+            {categories.map(c => (
               <TabsTrigger
                 key={c}
                 value={c}
-                onClick={() => setFilter(c === "All" ? "All" : (c === "Bureau" ? "Bureau" : c))}
+                onClick={() => setFilter(c)}
                 className="px-6 py-2 font-bold tracking-tight data-[state=active]:bg-primary data-[state=active]:text-primary-foreground"
               >
-                {c === "All" ? (t.language === 'en' ? 'All' : 'Tout') : c}
+                {c === "All" ? (language === 'en' ? 'All' : 'Tout') : c}
               </TabsTrigger>
             ))}
           </TabsList>
@@ -99,6 +95,8 @@ export default function Work() {
                 <img
                   src={project.image}
                   alt={project.title}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-all duration-700 group-hover:scale-105"
                   referrerPolicy="no-referrer"
                 />
@@ -122,17 +120,15 @@ export default function Work() {
                     </div>
                   </div>
                   <div className="flex gap-4">
-                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition-all">
-                      <Github size={20} />
-                    </a>
-                    {project.link ? (
+                    {project.github && (
+                      <a href={project.github} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition-all">
+                        <Github size={20} />
+                      </a>
+                    )}
+                    {project.link && (
                       <a href={project.link} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition-all">
                         <ExternalLink size={20} />
                       </a>
-                    ) : (
-                      <button className="p-2 rounded-full border border-border opacity-30 cursor-not-allowed">
-                        <ExternalLink size={20} />
-                      </button>
                     )}
                   </div>
                 </div>
@@ -157,7 +153,7 @@ export default function Work() {
               <div className="absolute -bottom-6 -right-6 bg-background border border-border p-6 rounded-2xl z-20 shadow-xl hidden md:block">
                 <div className="text-4xl font-black tracking-tighter">99.9%</div>
                 <div className="text-[10px] font-mono font-bold uppercase tracking-widest text-muted-foreground mt-1 text-foreground">
-                  {t.language === 'en' ? 'Uptime SLA Guaranteed' : 'Disponibilité SLA Garantie'}
+                  {language === 'en' ? 'Uptime SLA Guaranteed' : 'Disponibilité SLA Garantie'}
                 </div>
               </div>
             </div>

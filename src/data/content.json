@@ -31,19 +31,13 @@
           "description": "Cross-platform mobile solutions for iOS and Android. High-performance native-feel experiences built for global scale.",
           "icon": "Smartphone"
         },
-        {
-          "id": 3,
-          "title": "Desktop Apps",
-          "description": "Powerful native desktop applications for Windows and macOS. Optimized for complex workflows and high-performance computing.",
-          "icon": "Monitor"
-        },
-        {
-          "id": 4,
-          "title": "API & Cloud Architecture",
-          "description": "Robust backend systems and serverless architectures optimized for security, reliability, and extreme traffic.",
-          "icon": "Server"
-        }
-      ]
+      {
+        "id": 3,
+        "title": "Desktop Apps",
+        "description": "Powerful native desktop applications for Windows and macOS. Optimized for complex workflows and high-performance computing.",
+        "icon": "Monitor"
+      }
+    ]
     },
     "work": {
       "title": "Featured Work",
@@ -58,103 +52,84 @@
     "portfolio": [
       {
         "id": 1,
-        "title": "RIAD",
+        "title": "Caspani Lawyers",
         "category": "Web",
-        "tech": ["TypeScript", "React"],
-        "description": "A modern web application built with TypeScript and React.",
-        "github": "https://github.com/OussamaBentaouil70/RIAD",
-        "link": "",
-        "image": "https://picsum.photos/seed/riad/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "International law firm supporting foreign individuals and businesses with Brazilian immigration, visas, citizenship, real estate and cross-border legal services.",
+        "image": "/projects/brazil-visas.jpg",
+        "link": "https://brazil-visas.com/"
       },
       {
         "id": 2,
-        "title": "Sofia Clinic",
+        "title": "ClicToConvert",
         "category": "Web",
-        "tech": ["TypeScript", "React"],
-        "description": "A clinic management web application.",
-        "github": "https://github.com/OussamaBentaouil70/sofia-clinic",
-        "link": "https://dental.soufia-clinic.com/",
-        "image": "https://picsum.photos/seed/sofia/800/600"
+        "tech": ["React", "Vite", "SEO"],
+        "description": "Digital marketing agency founded in 2014 and certified Google Partner, delivering web design, SEO and Google Ads campaigns across Morocco.",
+        "image": "/projects/clictoconvert.jpg",
+        "link": "https://clictoconvert.com/"
       },
       {
         "id": 3,
-        "title": "Marrakech Proposal",
+        "title": "Immigrate Brazil",
         "category": "Web",
-        "tech": ["TypeScript", "Next.js"],
-        "description": "A proposal platform built with TypeScript and Next.js.",
-        "github": "https://github.com/OussamaBentaouil70/marrakech-proposal",
-        "link": "",
-        "image": "https://picsum.photos/seed/marrakech/800/600"
+        "tech": ["Next.js", "React", "Cloudflare"],
+        "description": "Boutique immigration law firm helping individuals and families secure Brazilian visas, residency and citizenship with fast, multilingual legal support.",
+        "image": "/projects/immigratebrazil.jpg",
+        "link": "https://immigratebrazil.com/"
       },
       {
         "id": 4,
-        "title": "Brazil Immigration",
+        "title": "Marrakech Proposal",
         "category": "Web",
-        "tech": ["HTML", "CSS", "JavaScript"],
-        "description": "Brazil immigration information website.",
-        "github": "https://github.com/OussamaBentaouil70/brazil-immigration",
-        "link": "",
-        "image": "https://picsum.photos/seed/brazil/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Luxury proposal and romantic event planning studio creating bespoke marriage proposals, photography, video and decor in Marrakech.",
+        "image": "/projects/marrakech-proposal-packages.jpg",
+        "link": "https://marrakech.proposal-packages.com/"
       },
       {
         "id": 5,
-        "title": "Image Prompt",
+        "title": "Barcelona Proposal Packages",
         "category": "Web",
-        "tech": ["JavaScript", "HTML", "CSS"],
-        "description": "A website to create image prompts and text prompts.",
-        "github": "https://github.com/OussamaBentaouil70/image_prompt",
-        "link": "",
-        "image": "https://picsum.photos/seed/imageprompt/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Luxury proposal and romantic celebration studio designing personalized marriage proposals and curated experiences across Barcelona.",
+        "image": "/projects/barcelona-proposal-packages.jpg",
+        "link": "https://barcelona.proposal-packages.com/"
       },
       {
         "id": 6,
-        "title": "My Marrakech Trip",
+        "title": "Wedding Planner Morocco",
         "category": "Web",
-        "tech": ["TypeScript", "Next.js"],
-        "description": "A travel platform for exploring Marrakech.",
-        "github": "https://github.com/OussamaBentaouil70/uptomarrakech",
-        "link": "https://mymarrakechtrip.com/",
-        "image": "https://picsum.photos/seed/mymarrakech/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Boutique luxury wedding and event planning studio in Marrakech crafting bespoke destination weddings and celebrations across Morocco.",
+        "image": "/projects/weddings-planner-morocco.jpg",
+        "link": "https://www.weddingsplannermorocco.com/"
       },
       {
         "id": 7,
-        "title": "CloudBankApp",
-        "category": "Desktop",
-        "tech": ["Java", "Cloud"],
-        "description": "A cloud-based banking application.",
-        "github": "https://github.com/OussamaBentaouil70/CloudBankApp",
-        "link": "",
-        "image": "https://picsum.photos/seed/cloudbank/800/600"
+        "title": "Weddings Planner Portugal",
+        "category": "Web",
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Luxury destination wedding planner creating bespoke celebrations in Lisbon, Sintra, the Algarve, Porto and the Douro Valley, plus proposals and private events.",
+        "image": "/projects/weddings-planner-portugal.jpg",
+        "link": "https://www.weddingsplannerportugal.com/"
       },
       {
         "id": 8,
-        "title": "MERN Estate",
+        "title": "Up To Marrakech",
         "category": "Web",
-        "tech": ["MongoDB", "Express", "React", "Node.js", "Tailwind"],
-        "description": "A real estate application built with the MERN stack.",
-        "github": "https://github.com/OussamaBentaouil70/mern-estate",
-        "link": "",
-        "image": "https://picsum.photos/seed/mern/800/600"
+        "tech": ["Next.js", "WordPress", "Cloudflare"],
+        "description": "Curated guide and online booking platform for luxury stays, restaurants, spas, activities and experiences in Marrakech.",
+        "image": "/projects/uptomarrakech.jpg",
+        "link": "https://uptomarrakech.com/"
       },
       {
         "id": 9,
-        "title": "Notes",
-        "category": "Desktop",
-        "tech": ["Python", "PyQt5", "SQLite"],
-        "description": "Desktop note-taking app with full CRUD, search, and export.",
-        "github": "https://github.com/OussamaBentaouil70/notes",
-        "link": "",
-        "image": "https://picsum.photos/seed/notes/800/600"
-      },
-      {
-        "id": 10,
-        "title": "Riad Landingpage",
+        "title": "Soggiorno Coffee Shop",
         "category": "Web",
-        "tech": ["HTML", "CSS"],
-        "description": "A landing page for a Moroccan riad guest house.",
-        "github": "https://github.com/OussamaBentaouil70/riad-landingpage",
-        "link": "",
-        "image": "https://picsum.photos/seed/riadlanding/800/600"
+        "tech": ["HTML", "CSS", "Vercel"],
+        "description": "Warm coffee shop website featuring a full menu of iced and hot drinks, fresh juices, specials, location details and contact information.",
+        "image": "/projects/soggiorno.jpg",
+        "link": "https://soggiorno.vercel.app/"
       }
     ],
     "testimonials": {
@@ -162,15 +137,57 @@
       "items": [
         {
           "id": 1,
-          "name": "Sarah Jenkins",
-          "role": "CTO, GlobalTrade",
-          "quote": "OB-dev delivered a system that scaled from 1k to 1M users smoothly. Their technical depth is unparalleled."
+          "name": "Caspani Lawyers",
+          "role": "Immigration Law Firm · Brazil Visas",
+          "quote": "OB-dev built a fast, multilingual website that makes our visa and immigration services clear to international clients. It has become a vital source of new consultations."
         },
         {
           "id": 2,
-          "name": "Marcus Thorne",
-          "role": "Founder, HyperScale",
-          "quote": "The most professional agency I've worked with. They don't just write code; they build products."
+          "name": "ClicToConvert",
+          "role": "Digital Marketing Agency · Morocco",
+          "quote": "The team understood our conversion goals from day one. Our new website loads fast, ranks well and showcases our SEO and Google Ads services with clarity."
+        },
+        {
+          "id": 3,
+          "name": "Immigrate Brazil",
+          "role": "Boutique Immigration Law Firm",
+          "quote": "Our new site presents complex immigration processes simply. Clients now find visa, residency and citizenship information easily and contact us with confidence."
+        },
+        {
+          "id": 4,
+          "name": "Marrakech Proposal",
+          "role": "Luxury Proposal & Event Studio",
+          "quote": "Our proposal packages finally look as premium online as they do in person. The site is elegant, fast and makes enquiries effortless."
+        },
+        {
+          "id": 5,
+          "name": "Barcelona Proposal Packages",
+          "role": "Luxury Proposal Studio · Barcelona",
+          "quote": "OB-dev created a refined website that captures the emotion of our proposals and lets couples explore our packages and book with ease."
+        },
+        {
+          "id": 6,
+          "name": "Wedding Planner Morocco",
+          "role": "Luxury Wedding Planner · Marrakech",
+          "quote": "They combined beautiful design with a smooth mobile experience. Our destination wedding services are now presented exactly as we wanted."
+        },
+        {
+          "id": 7,
+          "name": "Weddings Planner Portugal",
+          "role": "Destination Wedding Planner · Portugal",
+          "quote": "From Lisbon to the Douro Valley, our website now tells our story beautifully and brings us couples planning destination weddings in Portugal."
+        },
+        {
+          "id": 8,
+          "name": "Up To Marrakech",
+          "role": "Marrakech Guide · SEO & Online Booking",
+          "quote": "The SEO work on Up To Marrakech has made a real difference: we rank for key Marrakech searches and receive steady bookings for stays, restaurants, spas and experiences."
+        },
+        {
+          "id": 9,
+          "name": "Soggiorno Coffee Shop",
+          "role": "Coffee Shop · Marrakech",
+          "quote": "Our menu, specials and location are now online in a warm, easy-to-browse site. Customers love checking our drinks before they visit."
         }
       ]
     },
@@ -184,6 +201,66 @@
     },
     "blogs": [
       {
+        "id": "website-growth-engine",
+        "title": "Why Your Website Is Your Most Valuable Growth Engine",
+        "excerpt": "A great website is more than a digital brochure — it is a 24/7 sales, trust and growth engine for your business.",
+        "content": "Your website is often the first place a potential customer meets your brand. Before they call, visit your office or request a quote, they search online, compare options and make a judgement in seconds. A fast, clear and credible website shapes that judgement in your favour and keeps your business open even while you sleep.\n\nUnlike a traditional advertisement, a website works around the clock. It answers common questions, showcases your work, explains your services and guides visitors toward the next step. When a page is structured around real customer needs — clear headlines, simple navigation, visible contact options and proof such as reviews or case studies — it turns anonymous traffic into qualified enquiries.\n\nGrowth comes from consistency. A well-built site gives you a foundation for SEO, paid campaigns and social media, because every channel can send visitors to a destination that is designed to convert. You can measure what people search for, which pages they read and where they drop off, then improve the experience based on facts rather than guesses.\n\nTechnology matters here. A modern stack such as React or Next.js, paired with a reliable backend and clean hosting, delivers the speed and stability customers expect. Core Web Vitals, mobile performance and accessibility are no longer optional details; they directly affect search ranking, conversion rates and brand perception.\n\nThink of your website as an asset, not an expense. Every improvement — a clearer offer, a faster page, a better case study — compounds over time. Start with a focused website built around your business goals, then refine it as your audience grows. That is how a website becomes a true growth engine rather than a static online card.",
+        "date": "Dec 18, 2026",
+        "readTime": "6 min",
+        "category": "Strategy",
+        "image": "/blog/website-growth-engine.jpg"
+      },
+      {
+        "id": "mobile-apps-customer-experience",
+        "title": "How Mobile Apps Make Life Easier for Customers",
+        "excerpt": "From booking appointments to tracking orders, a well-designed mobile app removes friction and keeps your brand in your customers' pocket.",
+        "content": "Customers now expect convenience. They want to book a service while commuting, check an order from their sofa or message a business without searching for an email address. A mobile app puts those interactions directly in their hands and removes the small barriers that often lead to abandonment.\n\nThe biggest benefit is speed. A dedicated app can remember preferences, store payment details securely and offer one-tap rebooking or reordering. Notifications keep customers informed about upcoming appointments, delivery updates or exclusive offers, while in-app support gives them a direct line to your team when they need help.\n\nApps also create a more personal experience. A tailored home screen can highlight the services a customer actually uses, recommend relevant products and reward loyalty automatically. This level of personalisation is difficult to achieve through a website alone and helps customers feel valued instead of anonymous.\n\nFor businesses, a mobile app opens new revenue streams and stronger relationships. Push campaigns, loyalty programmes, subscriptions and memberships are all easier to manage when the customer already has your app installed. The key is to solve a real problem: do not build an app simply because it sounds modern. Build it because it makes a frequent task faster, simpler or more enjoyable.\n\nWhether you choose React Native for cross-platform reach or a native approach for platform-specific features, the experience must feel fast and intuitive. Focus on a few high-value flows, test them with real users and iterate. A mobile app that genuinely makes life easier earns a permanent place on your customer's home screen.",
+        "date": "Dec 5, 2026",
+        "readTime": "5 min",
+        "category": "Mobile",
+        "image": "/blog/mobile-apps-customer-experience.jpg"
+      },
+      {
+        "id": "seo-local-business",
+        "title": "SEO & Local Search: How to Get Found by Ready-to-Buy Customers",
+        "excerpt": "Ranking on Google is not about tricks: it starts with clear content, technical foundations and a strong local presence.",
+        "content": "Every day, people search with clear intent: web agency near me, best wedding planner in Marrakech or immigration lawyer Brazil. These searchers are not browsing for fun; they are looking for a solution. Appearing at the right moment can be one of the highest-return marketing channels available to a small or growing business.\n\nSearch engine optimisation starts with understanding the questions your customers ask. Build pages around services, locations and problems, and answer those questions clearly. Use descriptive titles, helpful headings and genuine content that demonstrates experience. Search engines reward pages that are useful, fast and easy to understand.\n\nLocal SEO matters just as much. Create and verify your Google Business Profile, keep your name, address and phone number consistent across directories, collect reviews and encourage satisfied clients to leave them. Show your location and service areas on your website, and add structured data so search engines can understand your business accurately.\n\nTechnical foundations are equally important. Ensure your site loads quickly, works smoothly on mobile, uses clean URLs and has a proper sitemap and robots.txt. Fix broken links and avoid thin pages that exist only to attract keywords. A well-structured website with fast hosting and modern code gives every page a better chance to rank.\n\nFinally, remember that SEO is a long-term investment. Publish helpful articles, improve existing pages and measure impressions, clicks and enquiries in Search Console. The goal is not simply to be found once, but to become the trusted result that customers choose again and again.",
+        "date": "Nov 22, 2026",
+        "readTime": "6 min",
+        "category": "SEO",
+        "image": "/blog/seo-local-business.jpg"
+      },
+      {
+        "id": "website-that-converts",
+        "title": "Anatomy of a Website That Converts Visitors into Customers",
+        "excerpt": "Design is more than decoration. The best websites guide attention, reduce doubt and make taking action feel obvious.",
+        "content": "A beautiful website is only valuable when it helps visitors take action. Conversion-focused design combines clarity, trust and flow: every section should make it easier for a visitor to understand your offer and say yes.\n\nIt starts above the fold. Within a few seconds, a visitor should understand who you are, what you do and why it matters. A strong headline, a short supporting sentence and a single clear call to action outperform clever slogans that leave people guessing.\n\nTrust is the next layer. Testimonials, project examples, client logos, transparent pricing or a clear process all reduce risk in the visitor's mind. Whichever questions are holding a customer back — Is this agency reliable? Will this work? How long does it take? — answer them on the page before they have to ask.\n\nFlow and hierarchy do the rest. Group related information, use whitespace to create focus and make buttons easy to find on both desktop and mobile. Remove unnecessary form fields, reduce distractions and make each step toward contact feel effortless.\n\nGood design also needs good performance. Slow pages lose visitors before the message is even seen, so optimise images, minimise heavy scripts and choose a clean frontend architecture. Combine thoughtful design with a smooth technical experience and your website stops being a brochure; it becomes a salesperson that works every hour of the day.",
+        "date": "Nov 8, 2026",
+        "readTime": "5 min",
+        "category": "Design",
+        "image": "/blog/website-that-converts.jpg"
+      },
+      {
+        "id": "online-booking-ecommerce",
+        "title": "Selling While You Sleep: E-commerce & Online Bookings for Modern Businesses",
+        "excerpt": "Let customers pay, book and reserve on their own schedule — including evenings, weekends and holidays.",
+        "content": "Many businesses still lose customers after hours. A client finds you on Saturday night, decides to buy or book, but the office is closed and the moment passes. E-commerce and online booking remove that bottleneck by letting people act immediately.\n\nAn online store or booking system works best when the process is simple. Show clear pricing, availability and delivery or appointment options. Allow guests to check out without creating an account, and support familiar payment methods. Every extra step is an opportunity for hesitation, so keep the path short and explain what happens next.\n\nFor service businesses, online booking reduces back-and-forth messages. Customers choose a time that suits them, receive automatic confirmations and get reminders before their appointment. Your team spends less time managing calendars and more time delivering the service. It also reduces no-shows and gives you a reliable view of upcoming demand.\n\nBehind the scenes, reliability matters. Use secure payment handling, protect customer data and connect orders or bookings to your inbox or CRM. Automated emails confirm receipts, appointments and next steps, building trust while saving admin time.\n\nYou do not need to launch a huge marketplace to benefit. Start with a focused online shop or a booking flow for your most popular service. Measure how many visitors complete their purchase or reservation, then improve the page step by step. Done well, e-commerce and online booking turn your website into a revenue channel that never closes.",
+        "date": "Oct 25, 2026",
+        "readTime": "5 min",
+        "category": "E-commerce",
+        "image": "/blog/online-booking-ecommerce.jpg"
+      },
+      {
+        "id": "website-cost-maintenance",
+        "title": "How Much Does a Website Cost? A Practical Guide for Business Owners",
+        "excerpt": "Understand what drives the price of a website — and why the cheapest option often costs more in the long run.",
+        "content": "One of the first questions every business owner asks is simple: how much will a website cost? The honest answer is that it depends on what the website needs to do. A clear landing page has a very different scope from an online store or a custom booking platform.\n\nSeveral factors shape the price. The number of pages, the design complexity and the amount of custom content all matter. Interactive features such as booking calendars, e-commerce, payment gateways, client portals or multilingual support require more development and testing. Integrations with your existing tools, CRM or email system also add work.\n\nSpeed, security and maintainability are part of the investment. A website built on clean, modern code is easier to update and less likely to break. Skilled development includes responsive design, performance optimisation, accessibility, SEO foundations and proper hosting setup — details that are easy to overlook until something goes wrong.\n\nOngoing maintenance should be planned from the start. Regular updates, backups, security monitoring, content changes and small improvements keep a site healthy and effective. Many agencies offer monthly support plans so businesses can fix issues quickly and keep evolving without rebuilding from scratch.\n\nRather than choosing the cheapest quote, compare value. Ask what is included, who owns the code, how the site will be maintained and how results will be measured. A website is a long-term business asset; investing in a solid foundation usually costs less than repairing a fragile one later.",
+        "date": "Oct 10, 2026",
+        "readTime": "6 min",
+        "category": "Business",
+        "image": "/blog/website-cost-maintenance.jpg"
+      },
+      {
         "id": "scaling-2024",
         "title": "The Future of Scalable Architectures in 2024",
         "excerpt": "Exploring how serverless and edge computing are redefining enterprise application landscapes.",
@@ -195,13 +272,53 @@
       }
     ],
     "faq": {
-      "title": "Inquiry Engine",
+      "title": "FAQ",
       "tagline": "Architecting the future of software",
       "items": [
         {
           "id": 1,
           "question": "What technologies do you specialize in?",
-          "answer": "We specialize in modern stacks including React, Next.js, PHP/Laravel, and cross-platform app development."
+          "answer": "We build with modern stacks including React, Next.js, Vite, WordPress, PHP/Laravel, React Native for mobile apps, and Cloudflare or Vercel for fast, reliable hosting."
+        },
+        {
+          "id": 2,
+          "question": "What services does OB-dev offer?",
+          "answer": "We design and develop websites, mobile apps, desktop applications, e-commerce and online booking platforms, plus SEO, performance optimization and ongoing website maintenance."
+        },
+        {
+          "id": 3,
+          "question": "How much does a website cost?",
+          "answer": "Every project is quoted according to its scope. A focused showcase website is very different from a custom platform or online store. After a short discovery conversation, we provide a clear proposal with deliverables, timeline and fixed pricing."
+        },
+        {
+          "id": 4,
+          "question": "How long does a typical project take?",
+          "answer": "A showcase website usually takes 2 to 4 weeks, while larger platforms, e-commerce or booking systems can take 4 to 8 weeks or more. We agree on a clear timeline before starting and keep you updated at each milestone."
+        },
+        {
+          "id": 5,
+          "question": "Do you offer SEO and digital marketing?",
+          "answer": "Yes. We build SEO-ready websites with clean structure, fast loading, strong mobile performance and local search foundations. We can also support you with content optimization, Google Business Profile setup and ongoing SEO."
+        },
+        {
+          "id": 6,
+          "question": "Do you work with international clients?",
+          "answer": "Yes. We work remotely with clients in Europe, Africa, the Middle East and the Americas, and we deliver websites in English, French and other languages as needed."
+        },
+        {
+          "id": 7,
+          "question": "Do you provide maintenance after launch?",
+          "answer": "Yes. We offer ongoing support covering updates, backups, security monitoring, content changes and performance improvements so your website stays reliable and continues to evolve."
+        },
+        {
+          "id": 8,
+          "question": "Can you redesign an existing website?",
+          "answer": "Absolutely. We audit your current site, preserve what already works, improve design, speed and structure, and handle the migration carefully to protect your SEO and existing traffic."
+        },
+        {
+          "id": 9,
+          "question": "How do I start a project?",
+          "answer": "Send us a message through the contact form with a few details about your business and goals. We will reply to schedule a discovery call and prepare a tailored proposal."
         }
       ]
     },
@@ -262,19 +379,13 @@
           "description": "Solutions mobiles multiplateformes pour iOS et Android. Expériences performantes au rendu natif.",
           "icon": "Smartphone"
         },
-        {
-          "id": 3,
-          "title": "Applications Bureau",
-          "description": "Puissantes applications de bureau natives pour Windows et macOS. Optimisées pour les flux de travail complexes.",
-          "icon": "Monitor"
-        },
-        {
-          "id": 4,
-          "title": "API & Architecture Cloud",
-          "description": "Systèmes backend robustes et architectures sans serveur optimisées pour la sécurité et la fiabilité.",
-          "icon": "Server"
-        }
-      ]
+      {
+        "id": 3,
+        "title": "Applications Bureau",
+        "description": "Puissantes applications de bureau natives pour Windows et macOS. Optimisées pour les flux de travail complexes.",
+        "icon": "Monitor"
+      }
+    ]
     },
     "work": {
       "title": "Travaux Récents",
@@ -289,103 +400,84 @@
     "portfolio": [
       {
         "id": 1,
-        "title": "RIAD",
+        "title": "Caspani Lawyers",
         "category": "Web",
-        "tech": ["TypeScript", "React"],
-        "description": "Une application web moderne construite avec TypeScript et React.",
-        "github": "https://github.com/OussamaBentaouil70/RIAD",
-        "link": "",
-        "image": "https://picsum.photos/seed/riad/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Cabinet d'avocats international accompagnant particuliers et entreprises étrangères dans leurs démarches d'immigration, de visas, de citoyenneté, d'immobilier et de droit transfrontalier au Brésil.",
+        "image": "/projects/brazil-visas.jpg",
+        "link": "https://brazil-visas.com/"
       },
       {
         "id": 2,
-        "title": "Sofia Clinic",
+        "title": "ClicToConvert",
         "category": "Web",
-        "tech": ["TypeScript", "React"],
-        "description": "Une application web de gestion de clinique médicale.",
-        "github": "https://github.com/OussamaBentaouil70/sofia-clinic",
-        "link": "https://dental.soufia-clinic.com/",
-        "image": "https://picsum.photos/seed/sofia/800/600"
+        "tech": ["React", "Vite", "SEO"],
+        "description": "Agence de marketing digital fondée en 2014 et certifiée Google Partner, spécialisée en création de sites web, référencement naturel (SEO) et campagnes Google Ads au Maroc.",
+        "image": "/projects/clictoconvert.jpg",
+        "link": "https://clictoconvert.com/"
       },
       {
         "id": 3,
-        "title": "Marrakech Proposal",
+        "title": "Immigrate Brazil",
         "category": "Web",
-        "tech": ["TypeScript", "Next.js"],
-        "description": "Une plateforme de proposition construite avec TypeScript et Next.js.",
-        "github": "https://github.com/OussamaBentaouil70/marrakech-proposal",
-        "link": "",
-        "image": "https://picsum.photos/seed/marrakech/800/600"
+        "tech": ["Next.js", "React", "Cloudflare"],
+        "description": "Cabinet d'avocats en immigration accompagnant particuliers et familles dans l'obtention de visas, titres de séjour et de la citoyenneté brésilienne avec un suivi juridique rapide et multilingue.",
+        "image": "/projects/immigratebrazil.jpg",
+        "link": "https://immigratebrazil.com/"
       },
       {
         "id": 4,
-        "title": "Brazil Immigration",
+        "title": "Marrakech Proposal",
         "category": "Web",
-        "tech": ["HTML", "CSS", "JavaScript"],
-        "description": "Site d'information sur l'immigration au Brésil.",
-        "github": "https://github.com/OussamaBentaouil70/brazil-immigration",
-        "link": "",
-        "image": "https://picsum.photos/seed/brazil/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Studio de planification de demandes en mariage et d'événements romantiques de luxe à Marrakech : demandes sur mesure, photographie, vidéo et décoration.",
+        "image": "/projects/marrakech-proposal-packages.jpg",
+        "link": "https://marrakech.proposal-packages.com/"
       },
       {
         "id": 5,
-        "title": "Image Prompt",
+        "title": "Barcelona Proposal Packages",
         "category": "Web",
-        "tech": ["JavaScript", "HTML", "CSS"],
-        "description": "Un site web pour créer des prompts d'images et de texte.",
-        "github": "https://github.com/OussamaBentaouil70/image_prompt",
-        "link": "",
-        "image": "https://picsum.photos/seed/imageprompt/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Studio de propositions de mariage et de célébrations romantiques de luxe concevant des expériences personnalisées et élégantes à Barcelone.",
+        "image": "/projects/barcelona-proposal-packages.jpg",
+        "link": "https://barcelona.proposal-packages.com/"
       },
       {
         "id": 6,
-        "title": "My Marrakech Trip",
+        "title": "Wedding Planner Morocco",
         "category": "Web",
-        "tech": ["TypeScript", "Next.js"],
-        "description": "Une plateforme de voyage pour découvrir Marrakech.",
-        "github": "https://github.com/OussamaBentaouil70/uptomarrakech",
-        "link": "https://mymarrakechtrip.com/",
-        "image": "https://picsum.photos/seed/mymarrakech/800/600"
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Studio de planification de mariages et d'événements de luxe à Marrakech, créant des mariages de destination et des célébrations sur mesure partout au Maroc.",
+        "image": "/projects/weddings-planner-morocco.jpg",
+        "link": "https://www.weddingsplannermorocco.com/"
       },
       {
         "id": 7,
-        "title": "CloudBankApp",
-        "category": "Bureau",
-        "tech": ["Java", "Cloud"],
-        "description": "Une application bancaire basée sur le cloud.",
-        "github": "https://github.com/OussamaBentaouil70/CloudBankApp",
-        "link": "",
-        "image": "https://picsum.photos/seed/cloudbank/800/600"
+        "title": "Weddings Planner Portugal",
+        "category": "Web",
+        "tech": ["React", "Vite", "Cloudflare"],
+        "description": "Wedding planner de luxe au Portugal : mariages de destination sur mesure à Lisbonne, Sintra, dans l'Algarve, à Porto et dans la vallée du Douro, ainsi que propositions et événements privés.",
+        "image": "/projects/weddings-planner-portugal.jpg",
+        "link": "https://www.weddingsplannerportugal.com/"
       },
       {
         "id": 8,
-        "title": "MERN Estate",
+        "title": "Up To Marrakech",
         "category": "Web",
-        "tech": ["MongoDB", "Express", "React", "Node.js", "Tailwind"],
-        "description": "Une application immobilière construite avec le stack MERN.",
-        "github": "https://github.com/OussamaBentaouil70/mern-estate",
-        "link": "",
-        "image": "https://picsum.photos/seed/mern/800/600"
+        "tech": ["Next.js", "WordPress", "Cloudflare"],
+        "description": "Guide curaté et plateforme de réservation en ligne pour les hébergements de luxe, restaurants, spas, activités et expériences à Marrakech.",
+        "image": "/projects/uptomarrakech.jpg",
+        "link": "https://uptomarrakech.com/"
       },
       {
         "id": 9,
-        "title": "Notes",
-        "category": "Bureau",
-        "tech": ["Python", "PyQt5", "SQLite"],
-        "description": "Application de notes de bureau avec CRUD complet, recherche et export.",
-        "github": "https://github.com/OussamaBentaouil70/notes",
-        "link": "",
-        "image": "https://picsum.photos/seed/notes/800/600"
-      },
-      {
-        "id": 10,
-        "title": "Riad Landingpage",
+        "title": "Soggiorno Coffee Shop",
         "category": "Web",
-        "tech": ["HTML", "CSS"],
-        "description": "Une page d'accueil pour une maison d'hôtes marocaine.",
-        "github": "https://github.com/OussamaBentaouil70/riad-landingpage",
-        "link": "",
-        "image": "https://picsum.photos/seed/riadlanding/800/600"
+        "tech": ["HTML", "CSS", "Vercel"],
+        "description": "Site vitrine chaleureux pour ce coffee shop : carte complète de boissons chaudes et glacées, jus frais, spécialités, localisation et coordonnées.",
+        "image": "/projects/soggiorno.jpg",
+        "link": "https://soggiorno.vercel.app/"
       }
     ],
     "testimonials": {
@@ -393,15 +485,57 @@
       "items": [
         {
           "id": 1,
-          "name": "Sarah Jenkins",
-          "role": "CTO, GlobalTrade",
-          "quote": "OB-dev a livré un système qui a évolué de 1k à 1M d'utilisateurs sans problème. Leur profondeur technique est inégalée."
+          "name": "Caspani Lawyers",
+          "role": "Cabinet d'avocats en immigration · Visas Brésil",
+          "quote": "OB-dev a créé un site rapide et multilingue qui rend nos services de visa et d'immigration clairs pour une clientèle internationale. C'est devenu une source essentielle de nouvelles consultations."
         },
         {
           "id": 2,
-          "name": "Marcus Thorne",
-          "role": "Fondateur, HyperScale",
-          "quote": "L'agence la plus professionnelle avec laquelle j'ai travaillé. Ils n'écrivent pas seulement du code ; ils construisent des produits."
+          "name": "ClicToConvert",
+          "role": "Agence de marketing digital · Maroc",
+          "quote": "L'équipe a compris nos objectifs de conversion dès le premier jour. Notre nouveau site est rapide, bien référencé et met en valeur nos services SEO et Google Ads avec clarté."
+        },
+        {
+          "id": 3,
+          "name": "Immigrate Brazil",
+          "role": "Cabinet d'avocats en immigration",
+          "quote": "Notre nouveau site explique simplement des démarches d'immigration complexes. Les clients trouvent facilement les informations sur les visas, la résidence et la nationalité, puis nous contactent en confiance."
+        },
+        {
+          "id": 4,
+          "name": "Marrakech Proposal",
+          "role": "Studio de demandes en mariage & événements de luxe",
+          "quote": "Nos offres de demandes en mariage ont enfin une image aussi premium en ligne qu'en personne. Le site est élégant, rapide et rend les demandes très simples."
+        },
+        {
+          "id": 5,
+          "name": "Barcelona Proposal Packages",
+          "role": "Studio de demandes en mariage · Barcelone",
+          "quote": "OB-dev a créé un site raffiné qui capture l'émotion de nos demandes en mariage et permet aux couples de découvrir nos formules et de réserver facilement."
+        },
+        {
+          "id": 6,
+          "name": "Wedding Planner Morocco",
+          "role": "Wedding planner de luxe · Marrakech",
+          "quote": "Ils ont associé un beau design à une expérience mobile fluide. Nos services de mariages de destination sont désormais présentés exactement comme nous le souhaitions."
+        },
+        {
+          "id": 7,
+          "name": "Weddings Planner Portugal",
+          "role": "Wedding planner de destination · Portugal",
+          "quote": "De Lisbonne à la vallée du Douro, notre site raconte désormais notre histoire avec élégance et nous amène des couples qui planifient leur mariage au Portugal."
+        },
+        {
+          "id": 8,
+          "name": "Up To Marrakech",
+          "role": "Guide de Marrakech · SEO & réservation en ligne",
+          "quote": "Le travail SEO sur Up To Marrakech a fait une vraie différence : nous nous positionnons sur les recherches clés à Marrakech et recevons des réservations régulières pour des séjours, restaurants, spas et expériences."
+        },
+        {
+          "id": 9,
+          "name": "Soggiorno Coffee Shop",
+          "role": "Coffee shop · Marrakech",
+          "quote": "Notre carte, nos spécialités et notre adresse sont maintenant en ligne dans un site chaleureux et facile à parcourir. Les clients aiment consulter nos boissons avant de venir."
         }
       ]
     },
@@ -415,6 +549,66 @@
     },
     "blogs": [
       {
+        "id": "website-growth-engine",
+        "title": "Pourquoi votre site web est votre moteur de croissance le plus précieux",
+        "excerpt": "Un bon site n'est pas une simple brochure numérique : c'est un moteur de vente, de confiance et de croissance qui travaille 24h/24.",
+        "content": "Votre site web est souvent le premier endroit où un client potentiel rencontre votre marque. Avant d'appeler, de passer à votre bureau ou de demander un devis, il cherche en ligne, compare les options et se forge un avis en quelques secondes. Un site rapide, clair et crédible oriente ce jugement en votre faveur et garde votre entreprise ouverte même pendant que vous dormez.\n\nContrairement à une publicité classique, un site travaille en continu. Il répond aux questions fréquentes, met en valeur vos réalisations, explique vos services et guide le visiteur vers la prochaine étape. Lorsqu'une page est construite autour des besoins réels des clients — titres clairs, navigation simple, moyens de contact visibles et preuves comme des avis ou des études de cas — elle transforme un trafic anonyme en demandes qualifiées.\n\nLa croissance vient de la régularité. Un site bien construit offre une base solide au référencement, aux campagnes payantes et aux réseaux sociaux, car chaque canal peut envoyer des visiteurs vers une destination pensée pour convertir. Vous pouvez mesurer ce que les gens recherchent, les pages qu'ils lisent et les endroits où ils abandonnent, puis améliorer l'expérience à partir de faits plutôt que d'intuitions.\n\nLa technologie compte. Une stack moderne comme React ou Next.js, associée à un backend fiable et à un hébergement de qualité, offre la vitesse et la stabilité attendues par les clients. Les Core Web Vitals, la performance mobile et l'accessibilité ne sont plus des détails optionnels : ils influencent directement le classement, le taux de conversion et la perception de la marque.\n\nConsidérez votre site comme un actif, pas comme une dépense. Chaque amélioration — une offre plus claire, une page plus rapide, une meilleure étude de cas — s'accumule avec le temps. Commencez par un site ciblé, aligné sur vos objectifs, puis faites-le évoluer à mesure que votre audience grandit. C'est ainsi qu'un site devient un véritable moteur de croissance plutôt qu'une carte de visite en ligne.",
+        "date": "18 Déc 2026",
+        "readTime": "6 min",
+        "category": "Stratégie",
+        "image": "/blog/website-growth-engine.jpg"
+      },
+      {
+        "id": "mobile-apps-customer-experience",
+        "title": "Comment les applications mobiles simplifient la vie de vos clients",
+        "excerpt": "De la prise de rendez-vous au suivi des commandes, une application bien pensée supprime les frictions et garde votre marque à portée de main.",
+        "content": "Les clients attendent aujourd'hui de la simplicité. Ils veulent réserver un service pendant leur trajet, suivre une commande depuis leur canapé ou écrire à une entreprise sans chercher une adresse e-mail. Une application mobile met ces interactions directement entre leurs mains et supprime les petits obstacles qui mènent souvent à l'abandon.\n\nLe premier bénéfice est la rapidité. Une application dédiée peut mémoriser les préférences, enregistrer les moyens de paiement en toute sécurité et permettre de réserver ou recommander en un geste. Les notifications tiennent le client informé de ses rendez-vous, de ses livraisons ou d'offres exclusives, tandis que le support intégré lui donne un accès direct à votre équipe.\n\nUne application crée aussi une expérience plus personnelle. Un écran d'accueil adapté peut mettre en avant les services réellement utilisés, recommander des produits pertinents et récompenser automatiquement la fidélité. Ce niveau de personnalisation est difficile à atteindre avec un site seul et donne au client le sentiment d'être considéré plutôt qu'anonyme.\n\nPour l'entreprise, une application ouvre de nouveaux revenus et renforce la relation client. Campagnes push, programmes de fidélité, abonnements et adhésions sont plus faciles à gérer lorsque le client a déjà installé votre application. L'essentiel est de résoudre un vrai problème : ne créez pas une application simplement parce que cela paraît moderne, mais parce qu'elle rend une tâche fréquente plus rapide, plus simple ou plus agréable.\n\nQue vous choisissiez React Native pour une portée multiplateforme ou une approche native pour des fonctionnalités spécifiques, l'expérience doit être fluide et intuitive. Concentrez-vous sur quelques parcours à forte valeur, testez-les avec de vrais utilisateurs et itérez. Une application qui simplifie vraiment la vie gagne une place durable sur l'écran d'accueil de vos clients.",
+        "date": "5 Déc 2026",
+        "readTime": "5 min",
+        "category": "Mobile",
+        "image": "/blog/mobile-apps-customer-experience.jpg"
+      },
+      {
+        "id": "seo-local-business",
+        "title": "SEO et recherche locale : comment être trouvé par des clients prêts à acheter",
+        "excerpt": "Être bien classé sur Google ne relève pas de l'astuce : cela commence par un contenu clair, des bases techniques solides et une présence locale forte.",
+        "content": "Chaque jour, des internautes recherchent avec une intention précise : agence web près de chez moi, meilleur wedding planner à Marrakech ou avocat en immigration au Brésil. Ces recherches ne sont pas faites par curiosité : elles visent une solution. Apparaître au bon moment peut être l'un des canaux marketing les plus rentables pour une petite entreprise ou une entreprise en croissance.\n\nLe référencement naturel commence par la compréhension des questions de vos clients. Construisez des pages autour de vos services, de vos zones géographiques et des problèmes que vous résolvez, puis répondez clairement. Utilisez des titres descriptifs, des intertitres utiles et un contenu authentique qui démontre votre expérience. Les moteurs de recherche valorisent les pages utiles, rapides et faciles à comprendre.\n\nLe SEO local compte tout autant. Créez et validez votre profil Google Business, gardez un nom, une adresse et un téléphone cohérents sur les annuaires, collectez des avis et encouragez vos clients satisfaits à en laisser. Indiquez votre localisation et vos zones d'intervention sur votre site, et ajoutez des données structurées pour aider les moteurs à comprendre votre activité.\n\nLes bases techniques sont également essentielles. Votre site doit se charger rapidement, fonctionner parfaitement sur mobile, utiliser des URL propres et disposer d'un sitemap et d'un fichier robots.txt corrects. Corrigez les liens cassés et évitez les pages trop pauvres créées uniquement pour attirer des mots-clés. Un site bien structuré, hébergé sur une infrastructure rapide avec un code moderne, donne à chaque page une meilleure chance de se classer.\n\nEnfin, rappelez-vous que le SEO est un investissement de long terme. Publiez des articles utiles, améliorez les pages existantes et suivez les impressions, les clics et les demandes dans Search Console. L'objectif n'est pas seulement d'être trouvé une fois, mais de devenir le résultat de confiance que vos clients choisissent encore et encore.",
+        "date": "22 Nov 2026",
+        "readTime": "6 min",
+        "category": "SEO",
+        "image": "/blog/seo-local-business.jpg"
+      },
+      {
+        "id": "website-that-converts",
+        "title": "Anatomie d'un site web qui transforme ses visiteurs en clients",
+        "excerpt": "Le design va bien au-delà de la décoration. Les meilleurs sites guident l'attention, lèvent les doutes et rendent l'action évidente.",
+        "content": "Un beau site n'a de valeur que s'il aide les visiteurs à passer à l'action. Le design orienté conversion combine clarté, confiance et fluidité : chaque section doit aider le visiteur à comprendre votre offre et à dire oui.\n\nTout commence au-dessus de la ligne de flottaison. En quelques secondes, le visiteur doit comprendre qui vous êtes, ce que vous faites et pourquoi cela compte. Un titre fort, une phrase d'accroche courte et un appel à l'action unique et clair sont plus efficaces que des slogans créatifs qui laissent le doute s'installer.\n\nLa confiance est la couche suivante. Témoignages, exemples de réalisations, logos clients, tarifs transparents ou processus clair réduisent le risque perçu. Quelles que soient les questions qui freinent le client — cette agence est-elle fiable ? Est-ce que cela va marcher ? Combien de temps cela prend-il ? — répondez-y sur la page avant qu'il ait besoin de demander.\n\nLa hiérarchie et le parcours font le reste. Regroupez les informations liées, utilisez les espaces blancs pour créer du focus et rendez les boutons faciles à trouver sur ordinateur comme sur mobile. Supprimez les champs de formulaire inutiles, limitez les distractions et rendez chaque étape vers le contact naturelle.\n\nUn bon design a aussi besoin de bonnes performances. Les pages lentes perdent des visiteurs avant même que le message soit lu : optimisez les images, réduisez les scripts lourds et choisissez une architecture frontend propre. En associant un design réfléchi à une expérience technique fluide, votre site cesse d'être une brochure pour devenir un commercial qui travaille à chaque heure de la journée.",
+        "date": "8 Nov 2026",
+        "readTime": "5 min",
+        "category": "Design",
+        "image": "/blog/website-that-converts.jpg"
+      },
+      {
+        "id": "online-booking-ecommerce",
+        "title": "Vendre pendant que vous dormez : e-commerce et réservation en ligne pour les entreprises modernes",
+        "excerpt": "Laissez vos clients payer, réserver et commander selon leur emploi du temps, soir, week-end et jours fériés compris.",
+        "content": "Beaucoup d'entreprises perdent encore des clients en dehors des heures d'ouverture. Un prospect vous trouve le samedi soir, décide d'acheter ou de réserver, mais le bureau est fermé et l'opportunité disparaît. L'e-commerce et la réservation en ligne suppriment ce goulot d'étranglement en permettant au client d'agir immédiatement.\n\nUne boutique ou un système de réservation fonctionne mieux quand le parcours est simple. Affichez clairement les prix, les disponibilités et les options de livraison ou de rendez-vous. Permettez de commander sans créer de compte et proposez des moyens de paiement familiers. Chaque étape supplémentaire est une occasion d'hésiter : gardez le chemin court et expliquez ce qui se passe ensuite.\n\nPour les entreprises de services, la réservation en ligne réduit les échanges de messages. Les clients choisissent un créneau qui leur convient, reçoivent une confirmation automatique et un rappel avant leur rendez-vous. Votre équipe passe moins de temps à gérer les agendas et plus de temps à délivrer le service. Les absences diminuent et la visibilité sur les prochains rendez-vous devient fiable.\n\nEn coulisses, la fiabilité est essentielle. Utilisez un traitement sécurisé des paiements, protégez les données clients et connectez commandes ou réservations à votre boîte mail ou à votre CRM. Des e-mails automatiques confirment les reçus, les rendez-vous et les prochaines étapes, renforçant la confiance tout en faisant gagner du temps administratif.\n\nPas besoin de lancer une immense marketplace pour en profiter. Commencez par une boutique ciblée ou un parcours de réservation pour votre service le plus demandé. Mesurez combien de visiteurs finalisent leur achat ou leur réservation, puis améliorez la page étape par étape. Bien conçus, l'e-commerce et la réservation en ligne transforment votre site en un canal de revenus qui ne ferme jamais.",
+        "date": "25 Oct 2026",
+        "readTime": "5 min",
+        "category": "E-commerce",
+        "image": "/blog/online-booking-ecommerce.jpg"
+      },
+      {
+        "id": "website-cost-maintenance",
+        "title": "Combien coûte un site web ? Guide pratique pour les dirigeants",
+        "excerpt": "Comprendre ce qui détermine le prix d'un site web — et pourquoi l'option la moins chère coûte souvent plus cher à long terme.",
+        "content": "L'une des premières questions de tout dirigeant est simple : combien va coûter un site web ? La réponse honnête est que cela dépend de ce que le site doit faire. Une page d'atterrissage claire n'a rien à voir avec une boutique en ligne ou une plateforme de réservation sur mesure.\n\nPlusieurs facteurs influencent le prix. Le nombre de pages, la complexité du design et la quantité de contenu personnalisé comptent. Les fonctionnalités interactives comme les calendriers de réservation, l'e-commerce, les passerelles de paiement, les espaces clients ou le multilingue demandent plus de développement et de tests. Les intégrations avec vos outils existants, votre CRM ou votre messagerie ajoutent aussi du travail.\n\nLa vitesse, la sécurité et la maintenabilité font partie de l'investissement. Un site construit avec un code propre et moderne est plus facile à faire évoluer et moins fragile. Un développement de qualité inclut le responsive, l'optimisation des performances, l'accessibilité, les bases du SEO et un hébergement correctement configuré — des détails faciles à négliger jusqu'au premier problème.\n\nLa maintenance doit être prévue dès le départ. Mises à jour régulières, sauvegardes, surveillance de la sécurité, modifications de contenu et petites améliorations gardent un site sain et efficace. De nombreuses agences proposent des offres de support mensuel pour corriger vite les problèmes et faire évoluer le site sans tout reconstruire.\n\nPlutôt que de choisir le devis le moins cher, comparez la valeur. Demandez ce qui est inclus, qui possède le code, comment le site sera maintenu et comment les résultats seront mesurés. Un site web est un actif de long terme : investir dans des fondations solides coûte généralement moins cher que de réparer plus tard un édifice fragile.",
+        "date": "10 Oct 2026",
+        "readTime": "6 min",
+        "category": "Business",
+        "image": "/blog/website-cost-maintenance.jpg"
+      },
+      {
         "id": "scaling-2024",
         "title": "L'avenir des architectures évolutives en 2024",
         "excerpt": "Découvrez comment le serverless et l'edge computing redéfinissent les paysages applicatifs d'entreprise.",
@@ -426,13 +620,53 @@
       }
     ],
     "faq": {
-      "title": "Moteur de Recherche",
+      "title": "FAQ",
       "tagline": "Architecturer l'avenir du logiciel",
       "items": [
         {
           "id": 1,
           "question": "Dans quelles technologies vous spécialisez-vous ?",
-          "answer": "Nous nous spécialisons dans les stacks modernes incluant React, Next.js, PHP/Laravel et le développement d'applications multiplateformes."
+          "answer": "Nous développons avec des stacks modernes incluant React, Next.js, Vite, WordPress, PHP/Laravel, React Native pour les applications mobiles, ainsi que Cloudflare ou Vercel pour un hébergement rapide et fiable."
+        },
+        {
+          "id": 2,
+          "question": "Quels services propose OB-dev ?",
+          "answer": "Nous concevons et développons des sites web, applications mobiles, applications de bureau, plateformes e-commerce et de réservation en ligne, ainsi que des prestations de SEO, d'optimisation des performances et de maintenance."
+        },
+        {
+          "id": 3,
+          "question": "Combien coûte un site web ?",
+          "answer": "Chaque projet fait l'objet d'un devis selon son périmètre. Un site vitrine ciblé est très différent d'une plateforme sur mesure ou d'une boutique en ligne. Après un premier échange, nous remettons une proposition claire avec livrables, délais et prix fixe."
+        },
+        {
+          "id": 4,
+          "question": "Combien de temps dure un projet ?",
+          "answer": "Un site vitrine prend généralement 2 à 4 semaines, tandis qu'une plateforme plus complexe, un e-commerce ou un système de réservation peut demander 4 à 8 semaines ou plus. Nous fixons un calendrier clair avant de commencer et vous tenons informé à chaque étape."
+        },
+        {
+          "id": 5,
+          "question": "Proposez-vous du SEO et du marketing digital ?",
+          "answer": "Oui. Nous concevons des sites prêts pour le référencement avec une structure propre, un chargement rapide, de bonnes performances mobiles et des bases de recherche locale. Nous pouvons aussi vous accompagner sur l'optimisation de contenu, Google Business Profile et le SEO continu."
+        },
+        {
+          "id": 6,
+          "question": "Travaillez-vous avec des clients internationaux ?",
+          "answer": "Oui. Nous travaillons à distance avec des clients en Europe, en Afrique, au Moyen-Orient et en Amérique, et nous livrons des sites en anglais, en français et dans d'autres langues selon vos besoins."
+        },
+        {
+          "id": 7,
+          "question": "Assurez-vous la maintenance après le lancement ?",
+          "answer": "Oui. Nous proposons un support continu couvrant les mises à jour, sauvegardes, surveillance de sécurité, modifications de contenu et améliorations de performance afin que votre site reste fiable et évolue."
+        },
+        {
+          "id": 8,
+          "question": "Pouvez-vous refondre un site existant ?",
+          "answer": "Bien sûr. Nous auditons votre site actuel, conservons ce qui fonctionne déjà, améliorons le design, la vitesse et la structure, puis gérons la migration avec soin pour protéger votre SEO et votre trafic."
+        },
+        {
+          "id": 9,
+          "question": "Comment démarrer un projet ?",
+          "answer": "Envoyez-nous un message via le formulaire de contact avec quelques informations sur votre activité et vos objectifs. Nous vous répondrons pour planifier un appel découverte et préparer une proposition personnalisée."
         }
       ]
     },

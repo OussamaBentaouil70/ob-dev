@@ -3,7 +3,7 @@ import { Github, Twitter, Linkedin } from "lucide-react";
 import { useLanguage } from "@/src/context/LanguageContext";
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   
   return (
     <footer className="bg-background border-t border-border pt-20 pb-10">
@@ -14,7 +14,7 @@ export default function Footer() {
             {t.agencyName}
           </Link>
           <p className="text-muted-foreground max-w-sm mb-8">
-            {t.language === 'en' 
+            {language === 'en' 
               ? 'Crafting professional, enterprise-grade digital experiences for visionary brands worldwide.' 
               : 'Création d\'expériences numériques professionnelles de qualité entreprise pour les marques visionnaires du monde entier.'
             }
@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-border/50 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-muted-foreground font-mono uppercase tracking-widest">
-        <p>© {new Date().getFullYear()} {t.agencyName}. {t.language === 'en' ? 'All rights reserved.' : 'Tous droits réservés.'}</p>
+        <p>© {new Date().getFullYear()} {t.agencyName}. {language === 'en' ? 'All rights reserved.' : 'Tous droits réservés.'}</p>
         <p className="opacity-50">Built with precision for the modern web.</p>
       </div>
     </footer>

@@ -6,8 +6,9 @@ import * as z from "zod";
 import { Button } from "@/src/components/ui/button";
 import { Input } from "@/src/components/ui/input";
 import { Textarea } from "@/src/components/ui/textarea";
-import { Mail, MapPin, Send } from "lucide-react";
-import { useState, useRef } from "react";
+import { motion } from "motion/react";
+import { CheckCircle2, Mail, MapPin, X } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/src/context/LanguageContext";
 
 const contactSchema = z.object({
@@ -15,14 +16,16 @@ const contactSchema = z.object({
   email: z.string().email("Invalid email address"),
   subject: z.string().min(5, "Subject must be at least 5 characters"),
   message: z.string().min(10, "Message must be at least 10 characters"),
+  website: z.string().max(200).optional(),
 });
 
 type ContactFormValues = z.infer<typeof contactSchema>;
 
 export default function Contact() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
+  const [error, setError] = useState<string | null>(null);
 
   const {
     register,
@@ -34,12 +37,33 @@ export default function Contact() {
   });
 
   const onSubmit = async (data: ContactFormValues) => {
-    // Simulate API call
-    console.log("Form data:", data);
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-    setSubmitted(true);
-    reset();
-    setTimeout(() => setSubmitted(false), 5000);
+    setError(null);
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      const result = await response.json().catch(() => null);
+      if (!response.ok) {
+        throw new Error(
+          result?.error ||
+            (language === "en"
+              ? "Unable to send your message. Please try again."
+              : "Impossible d'envoyer votre message. Veuillez réessayer.")
+        );
+      }
+      setSubmitted(true);
+      reset();
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : language === "en"
+            ? "Unable to send your message. Please try again."
+            : "Impossible d'envoyer votre message. Veuillez réessayer."
+      );
+    }
   };
 
   useGSAP(() => {
@@ -59,6 +83,20 @@ export default function Contact() {
     }, "-=0.6");
   }, { scope: containerRef });
 
+  useEffect(() => {
+    if (!submitted) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setSubmitted(false);
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [submitted]);
+
   return (
     <div ref={containerRef} className="pt-32 pb-32 min-h-screen">
       <div className="max-w-7xl mx-auto px-6">
@@ -76,7 +114,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-sm uppercase tracking-widest text-muted-foreground mb-1">Email</h4>
-                  <p className="text-xl font-medium">hello@ob-dev.agency</p>
+                  <p className="text-xl font-medium">oussama.bentaouil.ob@gmail.com</p>
                 </div>
               </div>
               <div className="flex items-start gap-6">
@@ -85,33 +123,25 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-sm uppercase tracking-widest text-muted-foreground mb-1">Office</h4>
-                  <p className="text-xl font-medium">Paris / Berlin / Tel Aviv</p>
+                  <p className="text-xl font-medium">{language === 'en' ? 'Marrakech, Morocco' : 'Marrakech, Maroc'}</p>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="contact-form bg-secondary/20 p-8 md:p-12 rounded-2xl border border-border">
-            {submitted ? (
-              <div className="h-full flex flex-col items-center justify-center text-center py-20">
-                <div className="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-primary mb-6">
-                  <Send size={40} />
-                </div>
-                <h3 className="text-3xl font-bold mb-4">
-                  {t.language === 'en' ? 'Transmission Received' : 'Transmission Reçue'}
-                </h3>
-                <p className="text-muted-foreground">
-                  {t.language === 'en' 
-                    ? "We'll scan your requirements and get back to you shortly." 
-                    : "Nous allons analyser vos besoins et vous recontacter rapidement."
-                  }
-                </p>
-                <Button variant="link" className="mt-8 font-bold" onClick={() => setSubmitted(false)}>
-                  {t.language === 'en' ? 'Send another message' : 'Envoyer un autre message'}
-                </Button>
-              </div>
-            ) : (
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
+                <div className="sr-only" aria-hidden="true">
+                  <label>
+                    Website
+                    <input
+                      {...register("website")}
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                    />
+                  </label>
+                </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div className="space-y-3">
                     <label className="text-xs font-mono uppercase tracking-widest text-muted-foreground flex items-center gap-2">
@@ -161,7 +191,13 @@ export default function Contact() {
                   {errors.message && <p className="text-destructive text-xs font-mono">{errors.message.message}</p>}
                 </div>
 
-                <Button size="xl" className="w-full font-black tracking-tight h-16 bg-primary text-primary-foreground hover:scale-[1.02] active:scale-[0.98] transition-all rounded-full shadow-2xl text-xl" disabled={isSubmitting}>
+                {error && (
+                  <p role="alert" aria-live="polite" className="text-sm font-medium text-destructive bg-destructive/10 border border-destructive/30 rounded-xl px-4 py-3">
+                    {error}
+                  </p>
+                )}
+
+                <Button type="submit" size="xl" className="w-full font-black tracking-tight h-16 bg-primary text-primary-foreground hover:scale-[1.02] active:scale-[0.98] transition-all rounded-full shadow-2xl text-xl" disabled={isSubmitting}>
                   {isSubmitting ? t.contact.status : t.contact.cta}
                 </Button>
                 
@@ -169,10 +205,57 @@ export default function Contact() {
                   {t.contact.secure}
                 </p>
               </form>
-            )}
           </div>
         </div>
       </div>
+
+      {submitted && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-6"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="contact-success-title"
+        >
+          <div
+            className="absolute inset-0 bg-background/80 backdrop-blur-sm"
+            onClick={() => setSubmitted(false)}
+          />
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.25 }}
+            className="relative w-full max-w-md bg-background border border-border rounded-3xl p-10 shadow-2xl text-center"
+          >
+            <button
+              type="button"
+              onClick={() => setSubmitted(false)}
+              aria-label={language === "en" ? "Close" : "Fermer"}
+              className="absolute top-4 right-4 p-2 rounded-full text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
+            >
+              <X size={20} />
+            </button>
+            <div className="w-20 h-20 mx-auto bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6">
+              <CheckCircle2 size={40} />
+            </div>
+            <h3 id="contact-success-title" className="text-3xl font-bold mb-4">
+              {language === "en" ? "Thank You!" : "Merci !"}
+            </h3>
+            <p className="text-muted-foreground leading-relaxed mb-8">
+              {language === "en"
+                ? "Your message has been sent successfully. We will get back to you shortly."
+                : "Votre message a bien été envoyé. Nous vous répondrons très rapidement."}
+            </p>
+            <Button
+              type="button"
+              size="xl"
+              onClick={() => setSubmitted(false)}
+              className="w-full h-14 rounded-full font-bold"
+            >
+              {language === "en" ? "Close" : "Fermer"}
+            </Button>
+          </motion.div>
+        </div>
+      )}
     </div>
   );
 }

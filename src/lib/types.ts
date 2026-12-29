@@ -12,6 +12,8 @@ export interface PortfolioItem {
   tech: string[];
   description: string;
   image: string;
+  link?: string;
+  github?: string;
 }
 
 export interface Testimonial {
